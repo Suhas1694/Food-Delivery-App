@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh Fork | Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#">Fresh<span>Fork</span></a><a class="cart-link" href="#order-panel">Your order <b id="cart-count">0</b></a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">GOOD FOOD, RIGHT ON TIME</p>
+      <h1>Your next favourite<br>is on the menu.</h1>
+      <p class="intro">Freshly made favourites, delivered to your door.</p>
+    </section>
+    <section class="menu" aria-labelledby="menu-heading">
+      <div class="section-heading"><div><p class="eyebrow">THE MENU</p><h2 id="menu-heading">Made for cravings</h2></div><span class="menu-note">Fresh picks · Made to order</span></div>
+      <div class="food-grid">
+        <article class="food-card">
+          <div class="food-art pizza-art" aria-hidden="true"><span>🍕</span><small>HOUSE FAVOURITE</small></div>
+          <div class="food-info"><div><h3>Garden Pizza</h3><p>Roasted peppers · mozzarella · basil</p></div><strong>₹250</strong></div>
+          <button type="button" data-item="Garden Pizza" data-price="250">Add to order <span>+</span></button>
+        </article>
+        <article class="food-card">
+          <div class="food-art burger-art" aria-hidden="true"><span>🍔</span><small>COMFORT CLASSIC</small></div>
+          <div class="food-info"><div><h3>House Burger</h3><p>Grilled patty · cheddar · house sauce</p></div><strong>₹120</strong></div>
+          <button type="button" data-item="House Burger" data-price="120">Add to order <span>+</span></button>
+        </article>
+      </div>
+    </section>
+    <section id="order-panel" class="order-panel">
+      <div><p class="eyebrow">YOUR BAG</p><h2 id="order-title">Ready when you are</h2><p id="order-message">Add a menu favourite to get started.</p></div>
+      <button id="place-order" class="place-order" type="button" disabled>Place order <span>→</span></button>
+    </section>
+  </main>
+  <footer>Fresh Fork <span>·</span> A little good food goes a long way.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
